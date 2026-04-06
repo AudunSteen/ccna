@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raspberry Pi Network Status</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Raspberry Pi Network Status Monitor</h1>
+        <p class="subtitle">Real-time network connectivity check</p>
+        
+        <div class="status-card">
+            <h2>Host Status</h2>
+            <div id="status-content">
+                <p class="loading">Loading network data...</p>
+            </div>
+            <button id="refresh-btn" class="btn">Refresh Status</button>
+        </div>
+
+        <div class="info-section">
+            <h3>About This Monitor</h3>
+            <p>This application monitors the network status of a Raspberry Pi, including:</p>
+            <ul>
+                <li>Online/Offline status</li>
+                <li>Network latency</li>
+                <li>SSH port (22) availability</li>
+                <li>HTTP port (80) availability</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
